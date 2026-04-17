@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlowFix Plumbing — Expert Plumbing Services</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-icon">&#128295;</span>
+        FlowFix
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact" class="btn btn--sm">Get a Quote</a>
+      </nav>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <span class="badge">Licensed &amp; Insured</span>
+        <h1 class="hero__heading">
+          Your Plumbing <br />
+          <span class="accent">Fixed Fast.</span>
+        </h1>
+        <p class="hero__sub">
+          24/7 emergency plumbing for residential &amp; commercial properties.
+          Honest pricing, same-day service, and work guaranteed.
+        </p>
+        <div class="hero__cta">
+          <a href="tel:+15551234567" class="btn btn--primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6.06 6.06l1.17-1.17a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call (555) 123-4567
+          </a>
+          <a href="#contact" class="btn btn--outline">Get a Free Quote</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat"><strong>15+</strong><span>Years Experience</span></div>
+          <div class="stat__divider"></div>
+          <div class="stat"><strong>2,400+</strong><span>Jobs Completed</span></div>
+          <div class="stat__divider"></div>
+          <div class="stat"><strong>24/7</strong><span>Emergency Service</span></div>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__card hero__card--top">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <div>
+            <strong>Fully Licensed</strong>
+            <span>State &amp; Local Certified</span>
+          </div>
+        </div>
+        <div class="hero__blob">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#2563eb" opacity="0.08" d="M44.7,-62.4C56.9,-53.2,65.1,-38.5,69.3,-22.8C73.5,-7.1,73.7,9.6,67.3,23.2C60.9,36.8,48,47.3,34.2,55.5C20.4,63.7,5.7,69.6,-9.7,70.5C-25.1,71.4,-41.1,67.3,-53.1,57.9C-65.1,48.5,-73,33.8,-74.9,18.4C-76.8,3,-72.7,-13.1,-64.1,-26C-55.5,-38.9,-42.4,-48.6,-29,-57.5C-15.6,-66.4,-2,-74.5,11.6,-73.4C25.3,-72.3,32.5,-71.6,44.7,-62.4Z" transform="translate(100 100)" />
+          </svg>
+          <div class="hero__icon-wrap">
+            <svg width="80" height="80" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="64" height="64" rx="32" fill="#2563eb" opacity="0.1"/>
+              <path d="M20 44l4-4m0 0l10-10m-10 10l-4 4m14-14l6-6a6 6 0 0 0-8.5-8.5l-6 6m14.5 8.5a6 6 0 0 1-8.5 0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="44" cy="20" r="4" stroke="#2563eb" stroke-width="2.5"/>
+            </svg>
+          </div>
+        </div>
+        <div class="hero__card hero__card--bottom">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+          <div>
+            <strong>Same-Day Available</strong>
+            <span>Book before 2 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll" id="scrollHint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__header">
+        <span class="badge">What We Do</span>
+        <h2>Our Services</h2>
+        <p>From leaky faucets to full repiping — we handle it all with precision.</p>
+      </div>
+      <div class="services__grid">
+        <div class="service-card" data-animate>
+          <div class="service-card__icon" style="--clr:#2563eb">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>Emergency Repairs</h3>
+          <p>Burst pipes, severe leaks, or flooding — we arrive within the hour, day or night.</p>
+        </div>
+        <div class="service-card" data-animate>
+          <div class="service-card__icon" style="--clr:#0891b2">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <h3>Drain Cleaning</h3>
+          <p>Hydro-jetting and snaking for stubborn clogs in sinks, tubs, and sewer lines.</p>
+        </div>
+        <div class="service-card" data-animate>
+          <div class="service-card__icon" style="--clr:#7c3aed">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3>Water Heaters</h3>
+          <p>Install, repair, or replace traditional and tankless water heater systems.</p>
+        </div>
+        <div class="service-card" data-animate>
+          <div class="service-card__icon" style="--clr:#dc2626">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2s-8 6-8 12a8 8 0 0 0 16 0c0-6-8-12-8-12z"/></svg>
+          </div>
+          <h3>Leak Detection</h3>
+          <p>Non-invasive technology to locate hidden leaks before they cause major damage.</p>
+        </div>
+        <div class="service-card" data-animate>
+          <div class="service-card__icon" style="--clr:#059669">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Bathroom &amp; Kitchen</h3>
+          <p>Fixture installs, remodels, and full plumbing rough-in for new construction.</p>
+        </div>
+        <div class="service-card" data-animate>
+          <div class="service-card__icon" style="--clr:#d97706">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+          </div>
+          <h3>Pipe Repiping</h3>
+          <p>Full or partial repiping with copper or PEX for aging homes and businesses.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section section--alt" id="about">
+    <div class="container about__inner">
+      <div class="about__visual" aria-hidden="true">
+        <div class="about__img-wrap">
+          <div class="about__img-placeholder">
+            <svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="1.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>Mike Harrington</span>
+            <span class="about__title-tag">Master Plumber</span>
+          </div>
+          <div class="about__badge">
+            <strong>15</strong>
+            <span>Years of<br/>Excellence</span>
+          </div>
+        </div>
+      </div>
+      <div class="about__text">
+        <span class="badge">About Us</span>
+        <h2>Local Plumber You Can Actually Trust</h2>
+        <p>
+          Hi, I'm Mike. I started FlowFix Plumbing in 2010 after spending years working for large
+          contractors where I saw too many homeowners overcharged for simple jobs. I built this
+          business on a different premise: <strong>transparent pricing, honest work, and standing
+          behind every repair.</strong>
+        </p>
+        <p>
+          Every job — big or small — gets the same attention to detail. We show up on time,
+          explain what's wrong before we touch anything, and leave your home cleaner than we found it.
+        </p>
+        <ul class="about__list">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            State-licensed Master Plumber (#PL-2948)
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Fully insured — $2M liability coverage
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Flat-rate pricing — no surprise bills
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            1-year workmanship warranty on all repairs
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section" id="why-us">
+    <div class="container">
+      <div class="section__header">
+        <span class="badge">Why Choose Us</span>
+        <h2>The FlowFix Difference</h2>
+        <p>We believe good plumbing means more than fixing pipes — it means earning your trust.</p>
+      </div>
+      <div class="why__grid">
+        <div class="why-card" data-animate>
+          <div class="why-card__num">01</div>
+          <h3>Upfront Pricing</h3>
+          <p>You'll know the full cost before any work begins. No hidden fees, ever.</p>
+        </div>
+        <div class="why-card" data-animate>
+          <div class="why-card__num">02</div>
+          <h3>On-Time Guarantee</h3>
+          <p>We arrive within the scheduled window — or your service call is free.</p>
+        </div>
+        <div class="why-card" data-animate>
+          <div class="why-card__num">03</div>
+          <h3>Clean Job Sites</h3>
+          <p>Shoe covers, drop cloths, and a full clean-up are standard practice, not extras.</p>
+        </div>
+        <div class="why-card" data-animate>
+          <div class="why-card__num">04</div>
+          <h3>Warranty Included</h3>
+          <p>12-month workmanship warranty on every repair. If it fails, we fix it free.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section--alt" id="testimonials">
+    <div class="container">
+      <div class="section__header">
+        <span class="badge">Reviews</span>
+        <h2>What Our Customers Say</h2>
+        <p>Real reviews from real homeowners in the community.</p>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card" data-animate>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Mike came out the same evening our basement started flooding. He had it fixed in under two hours and charged exactly what he quoted. Couldn't be happier."</p>
+          <div class="testimonial-card__author">
+            <div class="author-avatar">JD</div>
+            <div>
+              <strong>James D.</strong>
+              <span>Homeowner, Oak Park</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Finally a plumber who explains everything before touching anything. Replaced our water heater quickly and left zero mess. Will use FlowFix for everything."</p>
+          <div class="testimonial-card__author">
+            <div class="author-avatar">SR</div>
+            <div>
+              <strong>Sandra R.</strong>
+              <span>Homeowner, River North</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Had a stubborn clog that two other plumbers couldn't clear. FlowFix used their hydro-jet and solved it in 30 minutes. Competitive pricing too."</p>
+          <div class="testimonial-card__author">
+            <div class="author-avatar">TL</div>
+            <div>
+              <strong>Tom L.</strong>
+              <span>Property Manager</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__info">
+        <span class="badge">Get In Touch</span>
+        <h2>Request a Free Quote</h2>
+        <p>Fill out the form and we'll get back to you within 1 hour during business hours.</p>
+        <div class="contact__details">
+          <a href="tel:+15551234567" class="contact__item">
+            <div class="contact__item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6.06 6.06l1.17-1.17a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <strong>(555) 123-4567</strong>
+              <span>24/7 Emergency Line</span>
+            </div>
+          </a>
+          <a href="mailto:hello@flowfix.com" class="contact__item">
+            <div class="contact__item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <strong>hello@flowfix.com</strong>
+              <span>Replies within 1 hour</span>
+            </div>
+          </a>
+          <div class="contact__item">
+            <div class="contact__item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong>Oak Park &amp; Surrounding Areas</strong>
+              <span>30-mile service radius</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="John Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="john@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="service">Service Needed</label>
+          <select id="service" name="service" required>
+            <option value="" disabled selected>Select a service…</option>
+            <option>Emergency Repair</option>
+            <option>Drain Cleaning</option>
+            <option>Water Heater</option>
+            <option>Leak Detection</option>
+            <option>Bathroom / Kitchen</option>
+            <option>Pipe Repiping</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell Us About the Issue</label>
+          <textarea id="message" name="message" rows="4" placeholder="Describe the problem briefly…"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">
+          Send Request
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+        <p class="form__note">No spam. We'll only use your info to respond to your request.</p>
+        <div class="form__success" id="formSuccess" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <strong>Request sent!</strong> We'll be in touch within the hour.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="nav__logo">
+          <span class="nav__logo-icon">&#128295;</span>
+          FlowFix
+        </a>
+        <p>Expert plumbing. Honest pricing. Every time.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 FlowFix Plumbing. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="tel:+15551234567" class="fab" aria-label="Call us now">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6.06 6.06l1.17-1.17a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
